@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ramashray Paradise, Dewas | A Quieter Kind of Luxury</title>
+<meta name="description" content="Ramashray Paradise, Dewas, Madhya Pradesh: accommodation, dining, weddings, celebrations and corporate gatherings.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F2EFE7;--cream:#E8E3D8;--forest:#26382E;--olive:#747A60;--gold:#C6AD83;--taupe:#B9AD9B;--char:#292B27;
+--serif:'Cormorant Garamond','Playfair Display',Georgia,serif;--sans:'Manrope','Inter',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:90px;height:auto}
+body{margin:0;background:var(--ivory);color:var(--char);font:400 15px/1.75 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.1}
+h2{font-size:clamp(32px,4.4vw,54px)}
+p{margin:0 0 1em}
+em{font-style:italic}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:clamp(60px,8vw,110px) 0}
+.label{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--olive);margin-bottom:16px;display:block}
+.dark{background:var(--forest);color:var(--ivory)}
+.dark .label,.dark h2 em{color:var(--gold)}
+.dark p{opacity:.88}
+.cream{background:var(--cream)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ctr{text-align:center}
+.ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 26px;border:1px solid var(--gold);font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;background:transparent;color:inherit;cursor:pointer;transition:background .35s,color .35s,border-color .35s}
+.btn:hover{background:var(--gold);color:var(--forest)}
+.btn.fill{background:var(--forest);border-color:var(--forest);color:var(--ivory)}
+.btn.fill:hover{background:transparent;color:var(--forest);border-color:var(--gold)}
+.dark .btn.fill,.hero .btn.fill{background:var(--gold);border-color:var(--gold);color:var(--forest)}
+.dark .btn.fill:hover,.hero .btn.fill:hover{background:transparent;color:var(--ivory)}
+.link{font-size:11px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:4px;display:inline-block}
+/* frames */
+.frame{position:relative;padding:9px;border:1px solid var(--gold)}
+.frame::before,.frame::after{content:"";position:absolute;width:13px;height:13px;border:1px solid var(--gold);background:var(--ivory)}
+.frame::before{top:-1px;left:-1px;border-width:0 1px 1px 0}
+.frame::after{bottom:-1px;right:-1px;border-width:1px 0 0 1px}
+.cream .frame::before,.cream .frame::after{background:var(--cream)}
+.dark .frame::before,.dark .frame::after{background:var(--forest)}
+.dbl{border:1px solid var(--gold);padding:6px}.dbl>div{border:1px solid rgba(198,173,131,.45);padding:clamp(22px,4vw,56px)}
+.ph{position:relative;overflow:hidden;display:flex;align-items:flex-end;aspect-ratio:4/3;background:linear-gradient(135deg,#d6cfbd,#b9ad9b);border-radius:2px}
+.ph.g{background:linear-gradient(135deg,#4d5f50,#26382E)}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.frame:hover .ph>img{transform:scale(1.04)}
+.ph b{position:relative;font:500 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:10px 12px;color:rgba(41,43,39,.6)}
+.g b{color:rgba(242,239,231,.65)}
+.rule{display:flex;align-items:center;gap:16px;color:var(--olive);margin:0 auto;max-width:1180px;padding:0 24px}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:rgba(116,122,96,.45)}
+.rule .ic{color:var(--gold)}
+.orn{display:flex;align-items:center;gap:12px;color:var(--gold);margin:22px 0}.orn::after{content:"";width:56px;height:1px;background:var(--gold)}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);color:var(--ivory);border-bottom:1px solid transparent;transition:background .5s,color .5s,border-color .5s}
+header.solid{background:rgba(242,239,231,.97);color:var(--char);border-color:var(--gold)}
+.strip{background:var(--forest);color:var(--gold);text-align:center;font-size:10px;letter-spacing:.2em;padding:7px 12px;overflow:hidden;max-height:34px;transition:max-height .4s,padding .4s}
+header.solid .strip{max-height:0;padding:0 12px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;max-width:1280px;margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:19px;letter-spacing:.3em;line-height:1.05}
+.logo .ic{width:26px;height:26px;color:var(--gold)}
+.logo small{display:block;font:400 8.5px var(--sans);letter-spacing:.55em;opacity:.8;margin-top:3px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a.l{position:relative;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding:6px 0}
+nav a.l::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+nav a.l:hover::after{transform:scaleX(1)}
+.reserve{padding:10px 18px;font-size:10px;min-height:42px}
+header:not(.solid) .reserve{color:var(--ivory)}
+.burger{display:none;background:none;border:1px solid var(--gold);color:inherit;width:44px;height:44px;cursor:pointer;position:relative;z-index:61}
+.burger i{display:block;width:18px;height:1px;background:currentColor;margin:5px auto;transition:.3s}
+.burger[aria-expanded=true] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){opacity:0}
+.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mcta{display:none}
+@media(max-width:1020px){
+ .burger{display:block}.nav>.reserve{display:none}.nav{height:60px}.logo{font-size:15px;letter-spacing:.24em}.logo small{letter-spacing:.45em}
+ nav{position:fixed;inset:0;background:var(--forest);color:var(--ivory);z-index:60;padding:90px 28px 40px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+ nav.open{opacity:1;visibility:visible}
+ nav ul{flex-direction:column;gap:0}
+ nav a.l{display:block;font:500 28px var(--serif);letter-spacing:.04em;text-transform:none;padding:12px 0;border-bottom:1px solid rgba(198,173,131,.25)}
+ nav a.l::after{display:none}
+ .mcta{display:flex;color:var(--ivory)}
+}
+/* hero */
+.hero{position:relative;min-height:88svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ivory);padding:150px 0 90px;background:radial-gradient(ellipse at 75% 15%,#6f7f60,transparent 55%),linear-gradient(160deg,#3d503f,#1d2a22)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,33,27,.5),rgba(22,33,27,.25) 45%,rgba(22,33,27,.72))}
+.hero::after{content:"";position:absolute;inset:clamp(10px,1.8vw,22px);border:1px solid rgba(198,173,131,.55);pointer-events:none}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero .in{position:relative;z-index:1;max-width:760px;padding:0 28px;animation:rise 1.4s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero .label{color:var(--gold)}
+.hero h1{font-size:clamp(42px,8vw,96px);letter-spacing:.12em;margin:14px 0 18px}
+.hero h1 span{display:block;font:400 .3em var(--sans);letter-spacing:.7em;color:var(--gold);margin-top:.5em}
+.tag{font:italic 500 clamp(22px,3vw,32px) var(--serif);margin-bottom:12px}
+.hero .sub{max-width:470px;margin:0 auto 32px;font-size:14px;opacity:.9}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.hero .btn:not(.fill){color:var(--ivory)}
+.scroll{position:absolute;bottom:30px;left:50%;width:1px;height:46px;background:rgba(198,173,131,.35);overflow:hidden;z-index:1}
+.scroll::after{content:"";position:absolute;top:-50%;width:1px;height:50%;background:var(--gold);animation:drip 2.8s ease-in-out infinite}
+@keyframes drip{to{top:100%}}
+@media(max-width:700px){.hero{min-height:68svh;padding:112px 0 70px}.hero h1{font-size:clamp(38px,11vw,48px)}.hero h1 span{letter-spacing:.45em}.scroll{bottom:22px}}
+/* layouts */
+.split{display:grid;grid-template-columns:5fr 6fr;gap:clamp(30px,6vw,88px);align-items:center}
+.split.rev{grid-template-columns:6fr 5fr}.split .media{max-width:540px;width:100%}
+@media(max-width:820px){.split,.split.rev{grid-template-columns:1fr}.split.rev .media{order:-1}.split .media{max-width:none}.ph{aspect-ratio:16/10;max-height:240px;width:100%}}
+.hl{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid rgba(116,122,96,.45);border-bottom:1px solid rgba(116,122,96,.45)}
+.hl a{padding:32px 20px;text-align:center;border-left:1px solid rgba(116,122,96,.3);transition:background .4s}
+.hl a:first-child{border-left:0}.hl a:hover{background:rgba(198,173,131,.14)}
+.hl .ic{width:30px;height:30px;color:var(--olive);margin-bottom:12px}
+.hl h3{font-size:24px;margin-bottom:6px}.hl p{font-size:13px;margin:0;color:#5b5f55}
+@media(max-width:820px){.hl{grid-template-columns:1fr 1fr}.hl a{padding:24px 12px}.hl a:nth-child(3){border-left:0}.hl a:nth-child(n+3){border-top:1px solid rgba(116,122,96,.3)}}
+.rooms{display:grid;gap:56px;margin:48px 0 40px}
+.room{display:grid;grid-template-columns:6fr 5fr;gap:clamp(28px,5vw,72px);align-items:center}
+.room:nth-child(even){grid-template-columns:5fr 6fr}.room:nth-child(even) .frame{order:2}
+.room h3{font-size:32px;margin-bottom:10px}.room .meta{font-size:13px;color:#5b5f55;border-top:1px solid rgba(116,122,96,.4);padding-top:12px;margin:14px 0 20px}
+.room .frame{max-width:560px}
+@media(max-width:820px){.room,.room:nth-child(even){grid-template-columns:1fr;gap:24px}.room:nth-child(even) .frame{order:0}.rooms{gap:44px}}
+.ph-t{border-bottom:1px dashed var(--gold)}
+.facil{list-style:none;padding:0;margin:18px 0 26px}
+.facil li{padding:10px 0;border-bottom:1px solid rgba(116,122,96,.3);font-size:13.5px;display:flex;justify-content:space-between;gap:16px}
+.facil b{font-weight:400;font-size:11px;letter-spacing:.12em;color:var(--olive)}
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:108px;gap:14px;margin-top:42px}
+.gi{display:block;padding:5px;border:1px solid var(--gold);background:var(--ivory);cursor:zoom-in;font:inherit;overflow:hidden}
+.gi .ph{height:100%;width:100%;aspect-ratio:auto;max-height:none}
+.gi:hover .ph{filter:brightness(1.05)}
+.a{grid-column:span 3;grid-row:span 2}.b{grid-column:span 3}.c{grid-column:span 3}.d{grid-column:span 2;grid-row:span 3}.e{grid-column:span 2}.f{grid-column:span 2}
+@media(max-width:700px){.grid{grid-template-columns:1fr 1fr;grid-auto-rows:140px;gap:10px}.a{grid-column:span 2;grid-row:span 1}.b,.c,.e,.f{grid-column:span 1}.d{grid-column:span 1;grid-row:span 2}.a .ph,.gi .ph{max-height:none}}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(22,33,27,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}.lb .box{width:100%;max-width:760px}.lb .ph{max-height:70vh}
+.lb button{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:18px;width:46px;height:46px;background:none;border:1px solid var(--gold);color:var(--ivory);font-size:22px;cursor:pointer}
+/* reviews, contact, forms */
+.quote{max-width:720px;margin:36px auto 0;text-align:center;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:44px 20px}
+.quote p{font:italic 400 clamp(20px,2.6vw,26px)/1.5 var(--serif);opacity:1}
+.note{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.map{aspect-ratio:4/3;max-height:300px;width:100%;background:repeating-linear-gradient(45deg,#d9d3c2 0 1px,#e2ddcf 1px 14px);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;text-align:center}
+.map .ic{width:32px;height:32px;color:var(--forest)}
+.info{list-style:none;padding:0;margin:20px 0 26px}.info li{padding:12px 0;border-bottom:1px solid rgba(116,122,96,.3);font-size:14px}
+.info small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive)}
+.forms{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:48px}
+@media(max-width:900px){.forms{grid-template-columns:1fr}}
+form{border:1px solid var(--gold);padding:6px;background:var(--ivory)}
+form>div{border:1px solid rgba(116,122,96,.35);padding:clamp(22px,3.5vw,40px)}
+form h3{font-size:32px;margin-bottom:22px}
+label{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);margin-bottom:16px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:11px 0;border:0;border-bottom:1px solid var(--forest);background:transparent;font:400 15px var(--sans);color:var(--char);border-radius:0;transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--gold);box-shadow:0 1px 0 var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:480px){.two{grid-template-columns:1fr}}
+.err{display:block;color:#8a3b2e;font:400 12px var(--sans);letter-spacing:0;text-transform:none;min-height:0;margin-top:4px}
+.status{font-size:12.5px;margin-top:14px;color:var(--olive)}
+footer{background:var(--forest);color:var(--ivory);border-top:1px solid var(--gold);padding:72px 0 calc(26px + env(safe-area-inset-bottom,0px))}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+@media(max-width:820px){.fg{grid-template-columns:1fr 1fr}.fg>:first-child{grid-column:span 2}}
+footer h4{font:500 10.5px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
+footer ul{list-style:none;padding:0;margin:0}footer li{margin-bottom:10px;font-size:13px;opacity:.88}footer a:hover{color:var(--gold)}
+.fb{border-top:1px solid rgba(198,173,131,.35);margin-top:46px;padding-top:20px;font-size:11px;letter-spacing:.08em;opacity:.75;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="em" viewBox="0 0 24 24"><path d="M12 2l8 10-8 10-8-10z"/><path d="M12 7v10M12 12c-3-1-4-3-4-5M12 12c3-1 4-3 4-5"/></symbol>
+<symbol id="bed" viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 00-3-3h-7v5"/></symbol>
+<symbol id="din" viewBox="0 0 24 24"><path d="M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-2 6 0 8v10"/></symbol>
+<symbol id="rng" viewBox="0 0 24 24"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M12 3l1.5 2L12 7l-1.5-2z"/></symbol>
+<symbol id="grp" viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15c4 0 8 1 8 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol></defs></svg>
+
+<header id="hd">
+ <div class="strip">AN EXPERIENCE OF COMFORT, ELEGANCE &amp; CELEBRATION | DEWAS, INDIA</div>
+ <div class="nav">
+  <a href="#home" class="logo" aria-label="Ramashray Paradise, home"><svg class="ic"><use href="#em"/></svg><span>RAMASHRAY<small>PARADISE</small></span></a>
+  <nav id="nav" aria-label="Primary"><ul>
+   <li><a class="l" href="#home">Home</a></li><li><a class="l" href="#property">The Property</a></li><li><a class="l" href="#stay">Stay</a></li><li><a class="l" href="#dining">Dining</a></li><li><a class="l" href="#celebrations">Celebrations</a></li><li><a class="l" href="#gallery">Gallery</a></li><li><a class="l" href="#contact">Contact</a></li></ul>
+   <a class="btn fill mcta" href="#room-enquiry">Reserve your stay</a></nav>
+  <a href="#room-enquiry" class="btn reserve">Reserve your stay</a>
+  <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <!-- Add hero photo: <img src="hero.jpg" alt="Ramashray Paradise, Dewas" fetchpriority="high"> -->
+ <div class="in">
+  <span class="label">Dewas | Madhya Pradesh</span>
+  <h1>RAMASHRAY<span>PARADISE</span></h1>
+  <div class="tag">A Quieter Kind of Luxury.</div>
+  <p class="sub">Discover thoughtful hospitality, beautiful stays and memorable celebrations in a setting designed for meaningful moments.</p>
+  <div class="btns"><a class="btn fill" href="#property">Explore the property</a><a class="btn" href="#event-enquiry">Plan your celebration</a></div>
+ </div>
+ <div class="scroll" aria-hidden="true"></div>
+</div>
+
+<section id="property"><div class="wrap split rv">
+ <div><span class="label">The art of hospitality</span><h2>Some Places Are Meant to Be <em>Remembered.</em></h2><div class="orn"><svg class="ic"><use href="#em"/></svg></div>
+ <p>Discover a destination where comfortable stays, thoughtful hospitality and memorable gatherings come together. At Ramashray Paradise, every experience is an opportunity to create lasting memories.</p>
+ <a class="link" href="#contact">Discover our story</a></div>
+ <div class="media frame"><div class="ph"><b>Architectural photograph</b></div></div>
+</div>
+<div class="wrap rv"><div class="hl">
+ <a href="#stay"><svg class="ic"><use href="#bed"/></svg><h3>Accommodation</h3><p>Comfortable stays</p></a>
+ <a href="#dining"><svg class="ic"><use href="#din"/></svg><h3>Dining</h3><p>Food that gathers people</p></a>
+ <a href="#celebrations"><svg class="ic"><use href="#rng"/></svg><h3>Celebrations</h3><p>Weddings and occasions</p></a>
+ <a href="#corporate"><svg class="ic"><use href="#grp"/></svg><h3>Gatherings</h3><p>Meetings and events</p></a>
+</div></div></section>
+
+<section id="stay" class="cream"><div class="wrap">
+ <div class="ctr rv"><span class="label">The accommodation</span><h2>Stay a Little <em>Longer.</em></h2>
+ <p style="max-width:520px;margin:18px auto 0">Comfort, thoughtful details and welcoming hospitality come together to make every stay memorable.</p></div>
+ <div class="rooms rv">
+  <article class="room"><div class="frame"><div class="ph"><b>Room photograph</b></div></div><div>
+   <h3 class="ph-t" style="display:inline-block">[Room category]</h3><p style="margin-top:10px">[Short description, to be supplied]</p>
+   <div class="meta">Amenities: [confirmed list] &nbsp;|&nbsp; Capacity: [confirm]</div><a class="btn" href="#room-enquiry">Enquire about your stay</a></div></article>
+  <article class="room"><div class="frame"><div class="ph"><b>Room photograph</b></div></div><div>
+   <h3 class="ph-t" style="display:inline-block">[Room category]</h3><p style="margin-top:10px">[Short description, to be supplied]</p>
+   <div class="meta">Amenities: [confirmed list] &nbsp;|&nbsp; Capacity: [confirm]</div><a class="btn" href="#room-enquiry">Enquire about your stay</a></div></article>
+ </div></div></section>
+
+<section id="celebrations" class="dark"><div class="wrap rv"><div class="dbl"><div class="split rev">
+ <div class="media frame"><div class="ph g" style="aspect-ratio:4/5;max-height:440px"><b>Wedding photograph</b></div></div>
+ <div><span class="label">Moments that matter</span><h2>Made for Celebrations That <em>Last Forever.</em></h2><div class="orn"><svg class="ic"><use href="#em"/></svg></div>
+ <p>Bring your most meaningful occasions to life with thoughtful hospitality and memorable celebrations.</p>
+ <a class="btn fill" href="#event-enquiry">Plan your celebration</a></div>
+</div></div></div></section>
+
+<section id="dining"><div class="wrap split rv">
+ <div><span class="label">The dining experience</span><h2>Good Food. <em>Beautiful Moments.</em></h2><div class="orn"><svg class="ic"><use href="#em"/></svg></div>
+ <p>Discover dining experiences designed to bring people together.</p>
+ <p><span class="ph-t">[Verified restaurant details and menu highlights to be added]</span></p>
+ <a class="link" href="#contact">Discover dining</a></div>
+ <div class="media frame"><div class="ph"><b>Food photograph</b></div></div>
+</div></section>
+
+<section id="corporate" class="cream"><div class="wrap split rev rv">
+ <div class="media frame"><div class="ph"><b>Event space photograph</b></div></div>
+ <div><span class="label">Gather with purpose</span><h2>Spaces for Meaningful <em>Gatherings.</em></h2>
+ <p style="margin-top:16px">Explore hospitality for professional meetings, private gatherings and special occasions.</p>
+ <ul class="facil"><li>Facilities <b>[TO BE CONFIRMED]</b></li><li>Capacity <b>[TO BE CONFIRMED]</b></li></ul>
+ <a class="btn" href="#event-enquiry">Corporate enquiry</a></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+ <div class="ctr rv"><span class="label">A visual journey</span><h2>A Glimpse of the <em>Experience.</em></h2></div>
+ <div class="grid rv">
+  <button class="gi a" data-t="Property"><div class="ph"><b>Property</b></div></button>
+  <button class="gi b" data-t="Accommodation"><div class="ph"><b>Accommodation</b></div></button>
+  <button class="gi c" data-t="Dining"><div class="ph"><b>Dining</b></div></button>
+  <button class="gi d" data-t="Weddings"><div class="ph g"><b>Weddings</b></div></button>
+  <button class="gi e" data-t="Celebrations"><div class="ph"><b>Celebrations</b></div></button>
+  <button class="gi f" data-t="Architecture"><div class="ph"><b>Architecture</b></div></button>
+ </div></div></section>
+
+<section class="dark"><div class="wrap rv"><div class="ctr"><span class="label">Kind words</span><h2>Experiences Worth <em>Remembering.</em></h2></div>
+ <div class="quote"><p><span class="ph-t">[Paste a verified guest review here]</span></p><span class="note">Source and guest name to be added by owner</span></div></div></section>
+
+<section id="contact"><div class="wrap split rv">
+ <div><span class="label">Find your way</span><h2>Your Next Experience Begins <em>Here.</em></h2>
+ <ul class="info"><li><small>Address</small><span class="ph-t"> 9, Vikas Nagar Square, AB Rd, Ganga Nagar, Dewas, Madhya Pradesh </span></li><li><small>Phone</small><span class="ph-t"> 072722 59000</span></li><li><small>Email</small><span class="ph-t">[Email, if available]</span></li><li><small>Social</small><span class="ph-t">[Links, if available]</span></li></ul>
+ <a class="btn fill" href="https://www.google.com/maps/search/?api=1&amp;query=Ramashray+Paradise+Dewas" target="_blank" rel="noopener">Get directions</a></div>
+ <div class="media frame"><div class="map"><svg class="ic"><use href="#pin"/></svg><span style="font-size:13px">Map preview<br>opens in Google Maps</span></div></div>
+</div></section>
+
+<section class="cream"><div class="wrap"><div class="ctr rv"><span class="label">Enquiries</span><h2>Your Stay <em>Awaits.</em></h2></div>
+ <div class="forms rv">
+  <form id="room-enquiry" data-k="Room enquiry" novalidate><div><h3>Room enquiry</h3>
+   <label>Full name<input name="Name" data-req autocomplete="name"></label>
+   <label>Phone number<input name="Phone" type="tel" data-req data-tel autocomplete="tel"></label>
+   <div class="two"><label>Check-in<input name="Check-in" type="date" data-req data-in></label><label>Check-out<input name="Check-out" type="date" data-req data-out></label></div>
+   <label>Number of guests<input name="Guests" type="number" min="1" data-req></label>
+   <label>Additional message<textarea name="Message" rows="2"></textarea></label>
+   <button class="btn fill" type="submit">Enquire about your stay</button><div class="status" role="status"></div></div></form>
+  <form id="event-enquiry" data-k="Wedding &amp; event enquiry" novalidate><div><h3>Let's create something memorable</h3>
+   <label>Full name<input name="Name" data-req autocomplete="name"></label>
+   <label>Phone number<input name="Phone" type="tel" data-req data-tel autocomplete="tel"></label>
+   <div class="two"><label>Event type<select name="Event Type"><option>Wedding</option><option>Reception</option><option>Birthday or family</option><option>Corporate</option><option>Other</option></select></label>
+   <label>Preferred date<input name="Date" type="date"></label></div>
+   <label>Estimated guest count<input name="Guests" type="number" min="1"></label>
+   <label>Additional requirements<textarea name="Notes" rows="2"></textarea></label>
+   <button class="btn fill" type="submit">Discuss your event</button><div class="status" role="status"></div></div></form>
+ </div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="fg">
+ <div><div class="logo"><svg class="ic"><use href="#em"/></svg><span>RAMASHRAY<small>PARADISE</small></span></div><p style="margin-top:18px;font:italic 22px var(--serif);color:var(--gold)">A Quieter Kind of Luxury.</p></div>
+ <div><h4>Explore</h4><ul><li><a href="#property">The Property</a></li><li><a href="#stay">Stay</a></li><li><a href="#dining">Dining</a></li><li><a href="#celebrations">Celebrations</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+ <div><h4>Enquire</h4><ul><li><a href="#room-enquiry">Accommodation enquiry</a></li><li><a href="#event-enquiry">Wedding enquiry</a></li></ul></div>
+ <div><h4>Visit</h4><ul><li>[Verified address], Dewas</li><li>[Verified phone]</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Ramashray+Paradise+Dewas" target="_blank" rel="noopener">Directions</a></li><li>[Social links]</li></ul></div>
+</div><div class="fb"><span>&copy; Ramashray Paradise, Dewas. All rights reserved.</span><span>Modern in spirit. Timeless in presence.</span></div></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button id="lbx" aria-label="Close image">&times;</button><div class="box frame"><div class="ph g" style="aspect-ratio:3/2"><b id="lbt"></b></div></div></div>
+
+<script>
+// Add your WhatsApp number (country code + digits, e.g. 919876543210) to enable sending.
+var WHATSAPP_NUMBER="91XXXXXXXXXX";
+var hd=document.getElementById('hd'),nav=document.getElementById('nav'),bg=document.getElementById('bg'),last=null;
+function sc(){hd.classList.toggle('solid',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
+function menu(o){nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''}
+bg.onclick=function(){menu(!nav.classList.contains('open'))};
+nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var lb=document.getElementById('lb'),lbx=document.getElementById('lbx');
+function closeLb(){lb.classList.remove('on');if(last)last.focus()}
+document.querySelectorAll('.gi').forEach(function(g){g.onclick=function(){last=g;document.getElementById('lbt').textContent=g.dataset.t;lb.classList.add('on');lbx.focus()}});
+lb.onclick=function(e){if(e.target!==lb.querySelector('.box')&&!e.target.closest('.box'))closeLb()};lbx.onclick=closeLb;
+addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();menu(false)}});
+function setErr(el,msg){var l=el.closest('label'),s=l.querySelector('.err');if(!s){s=document.createElement('span');s.className='err';l.appendChild(s)}s.textContent=msg||'';el.setAttribute('aria-invalid',!!msg)}
+document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){
+ e.preventDefault();var ok=true,st=f.querySelector('.status');st.textContent='';
+ f.querySelectorAll('input,select,textarea').forEach(function(el){var m='';
+  if(el.hasAttribute('data-req')&&!el.value.trim())m='This field is required.';
+  else if(el.hasAttribute('data-tel')&&!/^\+?[0-9][0-9\s-]{8,14}$/.test(el.value.trim()))m='Enter a valid phone number.';
+  setErr(el,m);if(m)ok=false});
+ var i=f.querySelector('[data-in]'),o=f.querySelector('[data-out]');
+ if(i&&o&&i.value&&o.value&&o.value<=i.value){setErr(o,'Check-out must be after check-in.');ok=false}
+ if(!ok){var b=f.querySelector('[aria-invalid=true]');if(b)b.focus();return}
+ if(/X/.test(WHATSAPP_NUMBER)){st.textContent='Form is valid. The WhatsApp number is not set yet, so nothing was sent.';return}
+ var L=['*'+f.dataset.k+' | Ramashray Paradise*'];
+ new FormData(f).forEach(function(v,k){if(v)L.push(k+': '+v)});
+ window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(L.join('\n')),'_blank','noopener');
+ st.textContent='WhatsApp is opening with your enquiry. Press send there to submit it.';
+})});
+</script></body></html>
